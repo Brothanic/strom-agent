@@ -229,8 +229,10 @@ far: about €0.1333.
 ## How this was built
 
 Specified by the owner and implemented step by step with Claude Code. The
-owner went through the step 1 walkthrough; the owner's file-by-file review of
-steps 2 to 6 is still open.
+owner then worked through the core files (prices, agent loop, tools and
+approval, budget, config, evals) with guided questions, and found two flaws
+in the eval checks that were then fixed: dates and times counted as
+prices, and a rounding tolerance looser than the prompt asked for.
 
 ## Data source and license
 

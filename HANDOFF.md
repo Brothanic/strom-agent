@@ -1,6 +1,6 @@
 # Handoff
 
-Updated: 2026-11-05, Europe/Berlin.
+Updated: 2026-11-27, Europe/Berlin.
 
 ## Current state
 
@@ -140,8 +140,10 @@ Updated: 2026-11-05, Europe/Berlin.
   watch for `stop_reason: max_tokens`.
 - €0.05 per-run limit vs. Sonnet's worst-case estimate: about 3 calls fit;
   a run with more tool calls may stop on budget.
-- README "every file reviewed by the owner" is not claimed; the owner review
-  of steps 2–6 is open.
+- README "every file reviewed by the owner" is not claimed. The owner worked
+  through prices, agent loop, tools and approval, budget, config and evals
+  with guided questions (2026-10-16 to 2026-10-23); `cli.py`, `trace.py` and
+  the tests were not part of that.
 
 ## Findings worth keeping
 
@@ -154,13 +156,12 @@ Updated: 2026-11-05, Europe/Berlin.
 
 ## Next requested development step
 
-Owner review of steps 2–6 and the Console spend limit. Re-run the report
-question once to check the prompt fixes (credit line, hour wording). A new
-eval run would regenerate `evals/report.md` with the widened check (only
-when the owner asks for it). The approval prompt in a container is still
-untested; the report re-run above could cover both. Harder eval cases are
-listed in the README as a next step (owner's idea), since both models pass
-the current set.
+The Console spend limit. Re-run the report question once to check the
+prompt fixes (credit line, hour wording). A new eval run would regenerate
+`evals/report.md` with the widened check (only when the owner asks for it).
+The approval prompt in a container is still untested; the report re-run
+above could cover both. Harder eval cases are listed in the README as a
+next step (owner's idea), since both models pass the current set.
 
 ## Mac VS Code environment (2026-10-15)
 
